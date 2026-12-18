@@ -1,0 +1,65 @@
+/* Free UTM Builder: styles. Published by Los Angeles SEO Inc. MIT License. */
+.laseo-tool {
+  --lt-navy: #0b1f3f; --lt-navy-2: #14305e; --lt-orange: #f26522; --lt-orange-d: #d9540f;
+  --lt-ink: #1d2433; --lt-muted: #5b6577; --lt-line: #e3e7ee; --lt-bg: #f5f7fb; --lt-card: #fff;
+  --lt-good: #0f9d58; --lt-poor: #f4a100; --lt-bad: #e5383b; --lt-r: 14px;
+  color: var(--lt-ink); line-height: 1.55; max-width: 1080px; margin: 0 auto; text-align: left; box-sizing: border-box;
+}
+.laseo-tool *, .laseo-tool ::before, .laseo-tool ::after { box-sizing: border-box; }
+.laseo-tool p { margin: 0 0 .5em; }
+.laseo-tool a { color: var(--lt-navy-2); }
+.laseo-tool .lt-muted { color: var(--lt-muted); }
+.laseo-tool .lt-small { font-size: 14px; }
+.laseo-tool .lt-card { background: var(--lt-card); border: 1px solid var(--lt-line); border-radius: var(--lt-r); padding: 22px; box-shadow: 0 6px 22px rgba(11,31,63,.07); margin-bottom: 18px; }
+.laseo-tool .lt-h3 { margin: 0 0 12px; font-size: 20px; line-height: 1.3; color: var(--lt-navy); font-weight: 800; }
+.laseo-tool .lt-check { display: inline-flex; align-items: center; gap: 8px; margin: 10px 4px 0; font-size: 15px; color: var(--lt-ink); cursor: pointer; }
+.laseo-tool .lt-check input { width: 18px !important; height: 18px; flex: 0 0 auto; accent-color: var(--lt-orange); margin: 0; }
+.laseo-tool .lt-field label.lt-check { display: inline-flex; font-weight: 500; font-size: 14px; color: var(--lt-ink); margin-bottom: 0; }
+.laseo-tool .lt-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 16px; }
+.laseo-tool .lt-span { grid-column: 1 / -1; }
+.laseo-tool .lt-field label, .laseo-tool .lt-label { display: block; font-weight: 700; font-size: 14px; color: var(--lt-navy); margin-bottom: 5px; }
+.laseo-tool .lt-field label em { font-style: normal; font-weight: 500; color: var(--lt-muted); }
+.laseo-tool .lt-field input, .laseo-tool .lt-field select, .laseo-tool .lt-field textarea { width: 100%; font: inherit; font-size: 15px; padding: 10px 12px; border: 1.5px solid var(--lt-line); border-radius: 10px; background: #fff; color: var(--lt-ink); outline: none; }
+.laseo-tool .lt-field textarea { min-height: 84px; resize: vertical; }
+.laseo-tool .lt-field input:focus, .laseo-tool .lt-field select:focus, .laseo-tool .lt-field textarea:focus { border-color: var(--lt-orange); }
+.laseo-tool .lt-field .lt-hint { font-size: 13px; color: var(--lt-muted); margin-top: 4px; }
+.laseo-tool .lt-btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; font: inherit; font-weight: 700; font-size: 15px; line-height: 1.2; padding: 13px 22px; border-radius: 999px; border: 2px solid transparent; cursor: pointer; text-decoration: none; white-space: nowrap; transition: background .15s, color .15s, border-color .15s; }
+.laseo-tool .lt-btn--primary { background: var(--lt-orange); color: #fff; }
+.laseo-tool .lt-btn--primary:hover { background: var(--lt-orange-d); color: #fff; }
+.laseo-tool .lt-btn--outline { border-color: var(--lt-navy); color: var(--lt-navy); background: transparent; }
+.laseo-tool .lt-btn--outline:hover { background: var(--lt-navy); color: #fff; }
+.laseo-tool .lt-btn--sm { padding: 8px 14px; font-size: 14px; }
+.laseo-tool .lt-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+.laseo-tool .lt-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 14px; }
+.laseo-tool .lt-chip { font: inherit; font-size: 14px; font-weight: 600; padding: 7px 14px; border-radius: 999px; border: 1.5px solid var(--lt-line); background: #fff; color: var(--lt-navy); cursor: pointer; }
+.laseo-tool .lt-chip:hover, .laseo-tool .lt-chip[aria-pressed="true"] { border-color: var(--lt-orange); color: var(--lt-orange-d); background: #fff6f1; }
+.laseo-tool .lt-link { background: none; border: 0; padding: 0; font: inherit; color: var(--lt-navy-2); text-decoration: underline; cursor: pointer; }
+.laseo-tool .lt-output { background: #0e1a33; color: #e6edf8; border-radius: 12px; padding: 16px; margin: 0; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13.5px; line-height: 1.55; white-space: pre-wrap; word-break: break-all; max-height: 560px; overflow: auto; }
+.laseo-tool .lt-split { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 18px; align-items: start; }
+.laseo-tool .lt-sticky { position: sticky; top: 24px; }
+.laseo-tool .lt-repeat { border: 1px dashed #c9d1de; border-radius: 12px; padding: 12px; margin-bottom: 10px; background: var(--lt-bg); }
+.laseo-tool .lt-repeat__head { display: flex; justify-content: space-between; align-items: center; font-weight: 700; font-size: 14px; color: var(--lt-navy); margin-bottom: 8px; }
+.laseo-tool .lt-hours { display: grid; grid-template-columns: 110px 1fr 1fr auto; gap: 8px; align-items: center; font-size: 14px; }
+.laseo-tool .lt-hours input[type="time"] { padding: 7px 8px; }
+.laseo-tool .lt-msg { padding: 10px 14px; border-radius: 10px; font-size: 14px; margin: 10px 0 0; }
+.laseo-tool .lt-msg--warn { background: #fff7e6; color: #7a4d00; border: 1px solid #ffe1a6; }
+.laseo-tool .lt-msg--good { background: #ecf8f1; color: #0b6b3d; border: 1px solid #bfe6cf; }
+.laseo-tool .lt-msg--info { background: #eef3fb; color: var(--lt-navy); border: 1px solid #d3def0; }
+@media (max-width: 860px) {
+  .laseo-tool .lt-split { grid-template-columns: 1fr; }
+  .laseo-tool .lt-sticky { position: static; }
+}
+@media (max-width: 640px) {
+  .laseo-tool .lt-card { padding: 16px; }
+  .laseo-tool .lt-grid { grid-template-columns: 1fr; }
+  .laseo-tool .lt-hours { grid-template-columns: 90px 1fr 1fr; }
+  .laseo-tool .lt-hours label { grid-column: 1 / -1; }
+}
+/* UTM Builder extras */
+.laseo-tool .lt-btn:disabled { opacity: .6; cursor: not-allowed; }
+.laseo-tool [hidden] { display: none !important; }
+.laseo-tool .lt-output--url { font-size: 15px; background: var(--lt-bg); color: var(--lt-navy); border: 1.5px dashed #c9d1de; }
+.laseo-tool .lt-list { list-style: none; margin: 0; padding: 0; }
+.laseo-tool .lt-item { border-top: 1px solid var(--lt-line); padding: 12px 0; display: grid; grid-template-columns: 22px 1fr auto; gap: 10px; align-items: start; }
+.laseo-tool .lt-item:first-child { border-top: 0; }
+.laseo-tool .lt-item__desc { font-size: 14px; color: var(--lt-muted); margin-top: 2px; }
